@@ -1,0 +1,1 @@
+import{b as n,j as e,Q as a}from"./index-Y45lQVhT.js";function c({children:r}){const{isFetching:o,isSuccess:t,isError:s,isLoading:i}=n();return console.log(o,t,s,i),i?e.jsx("div",{children:"Loading ..."}):s?e.jsx(a,{to:"/login"}):r}export{c as default};
